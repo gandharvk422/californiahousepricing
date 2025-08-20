@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 # californiahousepricing
-=======
+
 # California House Pricing Prediction
 
 ## Software and Tools Requirements
@@ -15,4 +14,3 @@
 ```
     python -m venv venv
 ```
->>>>>>> 1eba32b (californiahousepricing)
